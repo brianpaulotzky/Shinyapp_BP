@@ -1,0 +1,13 @@
+name: Shinyapp_BP
+title: Shinyapp_BP
+username: paulotzkybrian
+account: paulotzkybrian
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18506666
+appGuid:
+bundleId: 12856691
+url: https://paulotzkybrian.shinyapps.io/Shinyapp_BP/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
